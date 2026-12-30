@@ -2,7 +2,7 @@
 
 **A decade in code · 2017–2026**
 
-https://github.com/user-attachments/assets/fe7ba1b0-bc12-4563-a861-6f0701d79006
+https://github.com/user-attachments/assets/c4e2b798-eae6-47ae-9fa7-a78a90e43bcb
 
 <div align='center'>
     <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">
