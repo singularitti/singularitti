@@ -1,8 +1,8 @@
 ### My Status
 
-[My 2025 highlights](https://year-in-code.com/user/singularitti) by [Graphite](https://graphite.com/):
+**A decade in code · 2017–2026**
 
-![2025](2025.png)
+https://github.com/user-attachments/assets/fe7ba1b0-bc12-4563-a861-6f0701d79006
 
 <div align='center'>
     <a href="https://github.com/vn7n24fzkq/github-profile-summary-cards">
